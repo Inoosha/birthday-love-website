@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="floating-hearts" aria-hidden="true">
+      <span class="heart heart-one">❤</span>
+      <span class="heart heart-two">❤</span>
+      <span class="heart heart-three">❤</span>
+      <span class="heart heart-four">❤</span>
+    </div>
+
+    <button class="music-toggle" id="music-toggle" aria-label="Play or pause background music" aria-pressed="false">
+      <span class="music-icon">♫</span>
+      <span class="music-wave">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <audio id="background-music" src="assets/music.mp3" preload="auto"></audio>
+
+    <main class="page-shell">
+      <section class="hero-card" id="hero-screen">
+        <p class="eyebrow">Birthday Surprise</p>
+        <h1>Happy Birthday, My Love ❤️</h1>
+        <p class="subtitle">A little surprise made just for you...</p>
+
+        <button class="heart-button" id="open-next" aria-label="Open the next surprise">
+          <span class="heart-icon">❤</span>
+        </button>
+
+        <p class="hint">Tap the glowing heart</p>
+      </section>
+
+      <section class="memories-section" id="memories" aria-labelledby="memories-title">
+        <div class="memories-card">
+          <p class="eyebrow">Our Memories</p>
+          <h2 id="memories-title">Our Memories</h2>
+          <p class="memories-copy">
+            Every moment with you feels like a soft melody, a warm candlelight, and a love story that never ends.
+          </p>
+
+          <div class="photo-card" id="photo-card">
+            <div class="photo-frame">
+              <img id="memory-image" class="memory-photo visible" src="assets/photo1.jpg" alt="A cherished memory" />
+              <div class="photo-caption" id="memory-caption">
+                The little moments with you are the ones I treasure most.
+              </div>
+            </div>
+
+            <div class="slideshow-controls">
+              <button class="slide-control" id="prev-memory" aria-label="Previous memory">❮</button>
+              <div class="progress-dots" id="progress-dots" aria-label="Photo progress"></div>
+              <button class="slide-control" id="next-memory" aria-label="Next memory">❯</button>
+            </div>
+
+            <p class="progress-text" id="progress-text">1 / 13</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter-section" aria-labelledby="letter-title">
+        <div class="letter-card">
+          <p class="eyebrow">Love Letter</p>
+          <h2 id="letter-title">A little note for you</h2>
+
+          <div class="envelope-wrapper" id="envelope-wrapper">
+            <button class="envelope-button" id="open-letter" aria-label="Open the love letter">
+              <span class="envelope-front">
+                <span class="envelope-label">Open this letter 💌</span>
+              </span>
+              <span class="envelope-back"></span>
+            </button>
+
+            <div class="letter-paper" id="letter-paper" aria-live="polite">
+              <div class="letter-text" id="letter-text"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-section" id="final-section" aria-labelledby="final-title">
+        <div class="final-card">
+          <img class="final-image" src="assets/final.jpg" alt="A romantic birthday moment" />
+          <div class="final-message">
+            <p class="eyebrow">Forever</p>
+            <h2 id="final-title">Happy Birthday, My Love ❤️</h2>
+            <p>I hope we create many more beautiful memories together.</p>
+            <p class="signature">Forever & Always ❤️</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
